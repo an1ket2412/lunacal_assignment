@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- LEFT EMPTY COLUMN -->
+  <div class="left-column"></div>
+
+  <!-- RIGHT SIDE CONTENT -->
+  <div class="right-column">
+
+    <!-- PROFILE TEXT WIDGET -->
+    <div class="widget">
+      <div class="tabs">
+        <button class="tab active" data-target="about">About Me</button>
+        <button class="tab" data-target="exp">Experiences</button>
+        <button class="tab" data-target="rec">Recommended</button>
+      </div>
+
+      <div class="tab-content active" id="about">
+        <p>Hello! I'm Dave, your sales rep here from Salesforce. I've been working at this awesome company for 3 years now.</p>
+        <p>I was born and raised in Albany, NY& have been living in Santa Carla for the past 10 years my wife Tiffany and my 4 year old twin daughters- Emma and Ella. Both of them are just starting school, so my calender is usually blocked between 9-10 AM. This is a...</p>
+      </div>
+
+      <div class="tab-content" id="exp">
+        <p>I specialize in helping clients discover the right Salesforce solutions based on workflow & scale.</p>
+      </div>
+
+      <div class="tab-content" id="rec">
+        <p>Suggested tools, training programs, and engagement resources will appear here.</p>
+      </div>
+    </div>
+
+    <!-- GALLERY WIDGET -->
+    <div class="widget">
+      <div class="gallery-header">
+        <span class="gallery-title">Gallery</span>
+        <button class="add-btn">+ Add Image</button>
+        <button class="arrow">&#8592;</button>
+        <button class="arrow">&#8594;</button>
+      </div>
+
+      <div class="gallery-grid">
+        <img src="image.webp" alt="">
+        <img src="image.webp" alt="">
+        <img src="image.webp" alt="">
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
